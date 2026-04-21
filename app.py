@@ -5,7 +5,7 @@ import requests
 app = Flask(__name__)
 
 # TODO: replace with your Azure API server URL
-api_url = "https://<your-azure-app-name>.azurewebsites.net/predict"
+api_url = "https://bpramjit-ml-api-bzfkftfwdvd3aqgn.westus3-01.azurewebsites.net/predict"
 
 
 @app.route("/")
